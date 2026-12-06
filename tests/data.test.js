@@ -1,6 +1,6 @@
 const fs = require("fs");
 const path = require("path");
-const data = JSON.parse(fs.readFileSync(path.join(__dirname, "../films.json"), "utf8"));
+const data = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/films.json"), "utf8"));
 const films = data.films;
 let failed = 0;
 function ok(cond, msg) { if (!cond) { console.error("FAIL", msg); failed++; } else { console.log("ok", msg); } }

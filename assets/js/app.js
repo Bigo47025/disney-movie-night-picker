@@ -243,7 +243,7 @@
     if (hideSeenEl.checked) refreshWheel();
   });
 
-  fetch("films.json")
+  fetch("data/films.json")
     .then((r) => {
       if (!r.ok) throw new Error("films " + r.status);
       return r.json();
