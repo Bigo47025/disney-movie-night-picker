@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Disney Movie Night Picker</title>
+  <meta name="description" content="Filter Disney and Pixar films by mood, runtime, rating and decade, then spin for a movie night pick.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232a1570'/%3E%3Cpath d='M32 8l5.5 16.9H56L41.2 35.3 46.8 52 32 41.6 17.2 52l5.6-16.7L8 24.9h18.5z' fill='%23ffd56a'/%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="stars"></div>
+    <div class="stars-2"></div>
+  </div>
+  <div class="wrap">
+    <header>
+      <p class="kicker">Family movie night</p>
+      <h1>Disney Movie Night Picker</h1>
+      <p class="lede">Filter the list, spin the wheel, and get a film for tonight. Mark ones you’ve already seen.</p>
+    </header>
+    <main>
+      <div class="filter-grid">
+        <label class="field">Mood
+          <select id="mood">
+            <option value="all">Any mood</option>
+          </select>
+        </label>
+        <label class="field">Runtime
+          <select id="runtime">
+            <option value="all">Any length</option>
+            <option value="short">Short (under 90 min)</option>
+            <option value="medium">Medium (90–110 min)</option>
+            <option value="long">Long (over 110 min)</option>
+          </select>
+        </label>
+        <label class="field">Age rating
+          <select id="rating">
+            <option value="all">Any rating</option>
+            <option value="G">G</option>
+            <option value="PG">PG</option>
+            <option value="NR">Not rated (older classic)</option>
+          </select>
+        </label>
+        <label class="field">Decade
+          <select id="decade">
+            <option value="all">Any decade</option>
+          </select>
+        </label>
+      </div>
+      <label class="field" style="flex-direction:row;align-items:center;gap:10px;color:var(--cream);margin-bottom:12px;">
+        <input type="checkbox" id="hide-seen" style="width:22px;height:22px;">
+        Hide films already on the seen list
+      </label>
+      <p class="count" id="count"></p>
+
+      <div class="wheel-wrap">
+        <div class="pointer" aria-hidden="true"></div>
+        <div class="wheel-stage">
+          <div class="wheel" id="wheel"></div>
+          <div class="wheel-labels" id="wheel-labels"></div>
+          <div class="hub" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <button class="btn-primary" id="spin" type="button">Spin the wheel</button>
+
+      <article class="card" id="result-card">
+        <p class="theme-pill" id="result-kicker">Your pick will land here</p>
+        <blockquote id="result-title">Give the wheel a spin</blockquote>
+        <div class="result-meta" id="result-meta"></div>
+        <p class="feedback" id="result-note" style="margin-top:12px;font-weight:800;color:var(--ink-soft);position:relative;z-index:1;"></p>
+        <div class="actions" style="margin-top:14px;">
+          <button id="mark-seen" type="button" class="ghost hidden" style="color:var(--ink);border-color:#d9c7a6;background:#fff;min-width:160px;" disabled>Mark as seen</button>
+        </div>
+      </article>
+
+      <section class="seen-list" id="seen-wrap" hidden>
+        <h2>Seen it</h2>
+        <ul id="seen-list"></ul>
+      </section>
+    </main>
+    <footer>
+      <p>Unofficial fan project, not affiliated with The Walt Disney Company.</p>
+      <p>Years and runtimes come from each film’s Wikipedia infobox. MPAA ratings come from Wikidata. Mary Poppins (1964) predates the MPAA system, so it is listed as not rated.</p>
+    </footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

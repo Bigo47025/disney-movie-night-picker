@@ -1,0 +1,992 @@
+{
+  "description": "Disney and Pixar feature films for a family movie night. Year and theatrical runtime come from the film's English Wikipedia infobox. MPAA rating comes from Wikidata property P1657. Mary Poppins (1964) predates the MPAA system (1968), so its rating is listed as NR.",
+  "sources": {
+    "wikipedia_lists": [
+      "https://en.wikipedia.org/wiki/List_of_Walt_Disney_Animation_Studios_films",
+      "https://en.wikipedia.org/wiki/List_of_Pixar_films"
+    ],
+    "wikidata_property": "P1657 (MPAA film rating)"
+  },
+  "films": [
+    {
+      "id": "snow-white",
+      "title": "Snow White and the Seven Dwarfs",
+      "year": 1937,
+      "runtime": 83,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "friendship",
+        "classic"
+      ]
+    },
+    {
+      "id": "pinocchio",
+      "title": "Pinocchio",
+      "year": 1940,
+      "runtime": 88,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "adventure",
+        "classic",
+        "dreams"
+      ]
+    },
+    {
+      "id": "dumbo",
+      "title": "Dumbo",
+      "year": 1941,
+      "runtime": 64,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "family",
+        "classic",
+        "short"
+      ]
+    },
+    {
+      "id": "bambi",
+      "title": "Bambi",
+      "year": 1942,
+      "runtime": 70,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "family",
+        "animals",
+        "classic"
+      ]
+    },
+    {
+      "id": "cinderella",
+      "title": "Cinderella",
+      "year": 1950,
+      "runtime": 74,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "dreams",
+        "classic"
+      ]
+    },
+    {
+      "id": "alice",
+      "title": "Alice in Wonderland",
+      "year": 1951,
+      "runtime": 75,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "funny",
+        "adventure",
+        "classic"
+      ]
+    },
+    {
+      "id": "peter-pan",
+      "title": "Peter Pan",
+      "year": 1953,
+      "runtime": 77,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "adventure",
+        "dreams",
+        "classic"
+      ]
+    },
+    {
+      "id": "lady-tramp",
+      "title": "Lady and the Tramp",
+      "year": 1955,
+      "runtime": 76,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "family",
+        "animals",
+        "classic"
+      ]
+    },
+    {
+      "id": "sleeping-beauty",
+      "title": "Sleeping Beauty",
+      "year": 1959,
+      "runtime": 75,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "dreams",
+        "classic"
+      ]
+    },
+    {
+      "id": "dalmatians",
+      "title": "One Hundred and One Dalmatians",
+      "year": 1961,
+      "runtime": 79,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "funny",
+        "animals",
+        "adventure"
+      ]
+    },
+    {
+      "id": "sword-stone",
+      "title": "The Sword in the Stone",
+      "year": 1963,
+      "runtime": 79,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "funny",
+        "adventure",
+        "classic"
+      ]
+    },
+    {
+      "id": "mary-poppins",
+      "title": "Mary Poppins",
+      "year": 1964,
+      "runtime": 139,
+      "rating": "NR",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "funny",
+        "family"
+      ]
+    },
+    {
+      "id": "jungle-book",
+      "title": "The Jungle Book",
+      "year": 1967,
+      "runtime": 78,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "animals",
+        "funny"
+      ]
+    },
+    {
+      "id": "aristocats",
+      "title": "The Aristocats",
+      "year": 1970,
+      "runtime": 79,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "funny",
+        "animals"
+      ]
+    },
+    {
+      "id": "robin-hood",
+      "title": "Robin Hood",
+      "year": 1973,
+      "runtime": 83,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "adventure",
+        "funny",
+        "music"
+      ]
+    },
+    {
+      "id": "pooh-many",
+      "title": "The Many Adventures of Winnie the Pooh",
+      "year": 1977,
+      "runtime": 74,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "friendship",
+        "funny",
+        "cozy"
+      ]
+    },
+    {
+      "id": "rescuers",
+      "title": "The Rescuers",
+      "year": 1977,
+      "runtime": 77,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "adventure",
+        "friendship"
+      ]
+    },
+    {
+      "id": "fox-hound",
+      "title": "The Fox and the Hound",
+      "year": 1981,
+      "runtime": 83,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "friendship",
+        "animals",
+        "family"
+      ]
+    },
+    {
+      "id": "little-mermaid",
+      "title": "The Little Mermaid",
+      "year": 1989,
+      "runtime": 83,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "adventure",
+        "dreams"
+      ]
+    },
+    {
+      "id": "beauty",
+      "title": "Beauty and the Beast",
+      "year": 1991,
+      "runtime": 84,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "dreams",
+        "family"
+      ]
+    },
+    {
+      "id": "aladdin",
+      "title": "Aladdin",
+      "year": 1992,
+      "runtime": 90,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "adventure",
+        "funny",
+        "music"
+      ]
+    },
+    {
+      "id": "lion-king",
+      "title": "The Lion King",
+      "year": 1994,
+      "runtime": 88,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "adventure",
+        "music",
+        "family"
+      ]
+    },
+    {
+      "id": "pocahontas",
+      "title": "Pocahontas",
+      "year": 1995,
+      "runtime": 81,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "courage",
+        "dreams"
+      ]
+    },
+    {
+      "id": "toy-story",
+      "title": "Toy Story",
+      "year": 1995,
+      "runtime": 81,
+      "rating": "G",
+      "studio": "pixar",
+      "moods": [
+        "funny",
+        "friendship",
+        "adventure"
+      ]
+    },
+    {
+      "id": "hunchback",
+      "title": "The Hunchback of Notre Dame",
+      "year": 1996,
+      "runtime": 91,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "courage",
+        "adventure"
+      ]
+    },
+    {
+      "id": "hercules",
+      "title": "Hercules",
+      "year": 1997,
+      "runtime": 93,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "funny",
+        "music",
+        "adventure"
+      ]
+    },
+    {
+      "id": "mulan",
+      "title": "Mulan",
+      "year": 1998,
+      "runtime": 88,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "courage",
+        "adventure",
+        "family"
+      ]
+    },
+    {
+      "id": "bugs-life",
+      "title": "A Bug's Life",
+      "year": 1998,
+      "runtime": 95,
+      "rating": "G",
+      "studio": "pixar",
+      "moods": [
+        "funny",
+        "adventure",
+        "friendship"
+      ]
+    },
+    {
+      "id": "tarzan",
+      "title": "Tarzan",
+      "year": 1999,
+      "runtime": 88,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "adventure",
+        "music",
+        "family"
+      ]
+    },
+    {
+      "id": "toy-story-2",
+      "title": "Toy Story 2",
+      "year": 1999,
+      "runtime": 92,
+      "rating": "G",
+      "studio": "pixar",
+      "moods": [
+        "funny",
+        "friendship",
+        "adventure"
+      ]
+    },
+    {
+      "id": "emperors-groove",
+      "title": "The Emperor's New Groove",
+      "year": 2000,
+      "runtime": 78,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "funny",
+        "adventure"
+      ]
+    },
+    {
+      "id": "monsters-inc",
+      "title": "Monsters, Inc.",
+      "year": 2001,
+      "runtime": 92,
+      "rating": "G",
+      "studio": "pixar",
+      "moods": [
+        "funny",
+        "friendship",
+        "family"
+      ]
+    },
+    {
+      "id": "lilo-stitch",
+      "title": "Lilo & Stitch",
+      "year": 2002,
+      "runtime": 85,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "funny",
+        "family",
+        "friendship"
+      ]
+    },
+    {
+      "id": "finding-nemo",
+      "title": "Finding Nemo",
+      "year": 2003,
+      "runtime": 100,
+      "rating": "G",
+      "studio": "pixar",
+      "moods": [
+        "adventure",
+        "family",
+        "funny"
+      ]
+    },
+    {
+      "id": "brother-bear",
+      "title": "Brother Bear",
+      "year": 2003,
+      "runtime": 85,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "family",
+        "adventure",
+        "animals"
+      ]
+    },
+    {
+      "id": "incredibles",
+      "title": "The Incredibles",
+      "year": 2004,
+      "runtime": 115,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "adventure",
+        "funny",
+        "family"
+      ]
+    },
+    {
+      "id": "chicken-little",
+      "title": "Chicken Little",
+      "year": 2005,
+      "runtime": 81,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "funny",
+        "adventure"
+      ]
+    },
+    {
+      "id": "cars",
+      "title": "Cars",
+      "year": 2006,
+      "runtime": 116,
+      "rating": "G",
+      "studio": "pixar",
+      "moods": [
+        "funny",
+        "friendship",
+        "adventure"
+      ]
+    },
+    {
+      "id": "ratatouille",
+      "title": "Ratatouille",
+      "year": 2007,
+      "runtime": 111,
+      "rating": "G",
+      "studio": "pixar",
+      "moods": [
+        "funny",
+        "dreams",
+        "family"
+      ]
+    },
+    {
+      "id": "walle",
+      "title": "WALL-E",
+      "year": 2008,
+      "runtime": 98,
+      "rating": "G",
+      "studio": "pixar",
+      "moods": [
+        "adventure",
+        "friendship",
+        "dreams"
+      ]
+    },
+    {
+      "id": "up",
+      "title": "Up",
+      "year": 2009,
+      "runtime": 96,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "adventure",
+        "family",
+        "friendship"
+      ]
+    },
+    {
+      "id": "princess-frog",
+      "title": "The Princess and the Frog",
+      "year": 2009,
+      "runtime": 97,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "dreams",
+        "adventure"
+      ]
+    },
+    {
+      "id": "toy-story-3",
+      "title": "Toy Story 3",
+      "year": 2010,
+      "runtime": 103,
+      "rating": "G",
+      "studio": "pixar",
+      "moods": [
+        "friendship",
+        "funny",
+        "family"
+      ]
+    },
+    {
+      "id": "tangled",
+      "title": "Tangled",
+      "year": 2010,
+      "runtime": 100,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "adventure",
+        "funny"
+      ]
+    },
+    {
+      "id": "cars-2",
+      "title": "Cars 2",
+      "year": 2011,
+      "runtime": 106,
+      "rating": "G",
+      "studio": "pixar",
+      "moods": [
+        "funny",
+        "adventure"
+      ]
+    },
+    {
+      "id": "pooh-2011",
+      "title": "Winnie the Pooh",
+      "year": 2011,
+      "runtime": 63,
+      "rating": "G",
+      "studio": "disney",
+      "moods": [
+        "funny",
+        "friendship",
+        "cozy"
+      ]
+    },
+    {
+      "id": "brave",
+      "title": "Brave",
+      "year": 2012,
+      "runtime": 93,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "courage",
+        "adventure",
+        "family"
+      ]
+    },
+    {
+      "id": "wreck-it-ralph",
+      "title": "Wreck-It Ralph",
+      "year": 2012,
+      "runtime": 101,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "funny",
+        "friendship",
+        "adventure"
+      ]
+    },
+    {
+      "id": "monsters-u",
+      "title": "Monsters University",
+      "year": 2013,
+      "runtime": 104,
+      "rating": "G",
+      "studio": "pixar",
+      "moods": [
+        "funny",
+        "friendship"
+      ]
+    },
+    {
+      "id": "frozen",
+      "title": "Frozen",
+      "year": 2013,
+      "runtime": 102,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "family",
+        "funny"
+      ]
+    },
+    {
+      "id": "big-hero-6",
+      "title": "Big Hero 6",
+      "year": 2014,
+      "runtime": 102,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "adventure",
+        "friendship",
+        "funny"
+      ]
+    },
+    {
+      "id": "inside-out",
+      "title": "Inside Out",
+      "year": 2015,
+      "runtime": 95,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "family",
+        "funny",
+        "friendship"
+      ]
+    },
+    {
+      "id": "good-dinosaur",
+      "title": "The Good Dinosaur",
+      "year": 2015,
+      "runtime": 94,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "adventure",
+        "friendship",
+        "family"
+      ]
+    },
+    {
+      "id": "zootopia",
+      "title": "Zootopia",
+      "year": 2016,
+      "runtime": 108,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "funny",
+        "adventure",
+        "friendship"
+      ]
+    },
+    {
+      "id": "finding-dory",
+      "title": "Finding Dory",
+      "year": 2016,
+      "runtime": 97,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "funny",
+        "family",
+        "adventure"
+      ]
+    },
+    {
+      "id": "moana",
+      "title": "Moana",
+      "year": 2016,
+      "runtime": 107,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "adventure",
+        "music",
+        "courage"
+      ]
+    },
+    {
+      "id": "cars-3",
+      "title": "Cars 3",
+      "year": 2017,
+      "runtime": 102,
+      "rating": "G",
+      "studio": "pixar",
+      "moods": [
+        "friendship",
+        "adventure"
+      ]
+    },
+    {
+      "id": "coco",
+      "title": "Coco",
+      "year": 2017,
+      "runtime": 105,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "music",
+        "family",
+        "dreams"
+      ]
+    },
+    {
+      "id": "incredibles-2",
+      "title": "Incredibles 2",
+      "year": 2018,
+      "runtime": 118,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "adventure",
+        "funny",
+        "family"
+      ]
+    },
+    {
+      "id": "ralph-breaks",
+      "title": "Ralph Breaks the Internet",
+      "year": 2018,
+      "runtime": 112,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "funny",
+        "friendship",
+        "adventure"
+      ]
+    },
+    {
+      "id": "toy-story-4",
+      "title": "Toy Story 4",
+      "year": 2019,
+      "runtime": 100,
+      "rating": "G",
+      "studio": "pixar",
+      "moods": [
+        "funny",
+        "friendship",
+        "adventure"
+      ]
+    },
+    {
+      "id": "frozen-2",
+      "title": "Frozen II",
+      "year": 2019,
+      "runtime": 103,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "adventure",
+        "family"
+      ]
+    },
+    {
+      "id": "onward",
+      "title": "Onward",
+      "year": 2020,
+      "runtime": 102,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "adventure",
+        "family",
+        "funny"
+      ]
+    },
+    {
+      "id": "soul",
+      "title": "Soul",
+      "year": 2020,
+      "runtime": 100,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "music",
+        "dreams",
+        "family"
+      ]
+    },
+    {
+      "id": "raya",
+      "title": "Raya and the Last Dragon",
+      "year": 2021,
+      "runtime": 107,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "adventure",
+        "courage",
+        "friendship"
+      ]
+    },
+    {
+      "id": "luca",
+      "title": "Luca",
+      "year": 2021,
+      "runtime": 95,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "friendship",
+        "funny",
+        "cozy"
+      ]
+    },
+    {
+      "id": "encanto",
+      "title": "Encanto",
+      "year": 2021,
+      "runtime": 102,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "family",
+        "funny"
+      ]
+    },
+    {
+      "id": "turning-red",
+      "title": "Turning Red",
+      "year": 2022,
+      "runtime": 100,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "funny",
+        "family",
+        "friendship"
+      ]
+    },
+    {
+      "id": "lightyear",
+      "title": "Lightyear",
+      "year": 2022,
+      "runtime": 105,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "adventure",
+        "friendship"
+      ]
+    },
+    {
+      "id": "strange-world",
+      "title": "Strange World",
+      "year": 2022,
+      "runtime": 102,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "adventure",
+        "family"
+      ]
+    },
+    {
+      "id": "elemental",
+      "title": "Elemental",
+      "year": 2023,
+      "runtime": 101,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "family",
+        "friendship",
+        "funny"
+      ]
+    },
+    {
+      "id": "wish",
+      "title": "Wish",
+      "year": 2023,
+      "runtime": 95,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "music",
+        "dreams",
+        "adventure"
+      ]
+    },
+    {
+      "id": "inside-out-2",
+      "title": "Inside Out 2",
+      "year": 2024,
+      "runtime": 96,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "funny",
+        "family",
+        "friendship"
+      ]
+    },
+    {
+      "id": "moana-2",
+      "title": "Moana 2",
+      "year": 2024,
+      "runtime": 100,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "adventure",
+        "music",
+        "friendship"
+      ]
+    },
+    {
+      "id": "elio",
+      "title": "Elio",
+      "year": 2025,
+      "runtime": 98,
+      "rating": "PG",
+      "studio": "pixar",
+      "moods": [
+        "adventure",
+        "friendship",
+        "funny"
+      ]
+    },
+    {
+      "id": "zootopia-2",
+      "title": "Zootopia 2",
+      "year": 2025,
+      "runtime": 108,
+      "rating": "PG",
+      "studio": "disney",
+      "moods": [
+        "funny",
+        "adventure",
+        "friendship"
+      ]
+    }
+  ]
+}
