@@ -88,4 +88,4 @@ The full list is in [`data/films.json`](data/films.json).
 
 Released under the [MIT License](LICENSE).
 
-MIT. See [LICENSE](LICENSE).
+See [LICENSE](LICENSE).
